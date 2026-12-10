@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Water Flow Arrow Painter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>WATER FLOW ARROW PAINTER</h1>
+        <p>Visualize how an aquarium pump circulates water</p>
+    </header>
+
+    <main>
+
+        <section class="info-panel">
+            <div class="info-card">
+                <span class="icon">💧</span>
+                <h3>Water Flow</h3>
+                <p>Draw directional arrows</p>
+            </div>
+
+            <div class="info-card">
+                <span class="icon">⚙️</span>
+                <h3>Water Pump</h3>
+                <p>Blue pump marker</p>
+            </div>
+
+            <div class="info-card">
+                <span class="icon">↗️</span>
+                <h3>Direction</h3>
+                <p>Drag to show movement</p>
+            </div>
+        </section>
+
+        <section class="aquarium-section">
+
+            <h2>Aquarium Water Circulation</h2>
+
+            <div class="instructions">
+                Click and drag inside the aquarium
+                to draw water-flow arrows.
+            </div>
+
+            <div class="canvas-container">
+
+                <canvas
+                    id="aquariumCanvas"
+                    width="900"
+                    height="450">
+                </canvas>
+
+            </div>
+
+            <div class="legend">
+                <span>🔵 Water Pump</span>
+                <span>➡ Water Flow Direction</span>
+            </div>
+
+            <div class="controls">
+
+                <button id="clearButton">
+                    CLEAR ARROWS
+                </button>
+
+                <button id="resetButton">
+                    RESET AQUARIUM
+                </button>
+
+            </div>
+
+            <p id="status">
+                Ready to draw water-flow arrows.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Water Flow Arrow Painter | Project 4</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

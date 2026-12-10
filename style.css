@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf6fa;
+    color: #17324d;
+}
+
+header {
+    background: linear-gradient(
+        135deg,
+        #075985,
+        #0284c7
+    );
+
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.info-panel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-card {
+    background: white;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.info-card .icon {
+    font-size: 30px;
+}
+
+.info-card h3 {
+    margin: 8px 0;
+    color: #0369a1;
+}
+
+.info-card p {
+    font-size: 13px;
+}
+
+.aquarium-section {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.aquarium-section h2 {
+    text-align: center;
+    margin-bottom: 12px;
+    color: #075985;
+}
+
+.instructions {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.canvas-container {
+    width: 100%;
+    overflow: hidden;
+    border: 4px solid #075985;
+    border-radius: 10px;
+    background: #b9e8f5;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 18px 0;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    background: #0284c7;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #075985;
+}
+
+#resetButton {
+    background: #dc5252;
+}
+
+#resetButton:hover {
+    background: #b91c1c;
+}
+
+#status {
+    text-align: center;
+    margin-top: 18px;
+    color: #075985;
+    font-size: 14px;
+}
+
+footer {
+    background: #075985;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    .info-panel {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    .aquarium-section {
+        padding: 12px;
+    }
+}
